@@ -1,0 +1,6 @@
+[submodule "rocksdb-10.1.3"]
+	path = rocksdb-10.1.3
+	url = https://github.com/ctaaone/rocksdb-iobpf
+[submodule "linux-6.14"]
+	path = linux-6.14
+	url = https://github.com/ctaaone/linux-6.14-IOBPF
